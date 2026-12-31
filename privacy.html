@@ -14,7 +14,7 @@
 <li>시행일: 2026년 12월 30일</li>
 </ul>
 <h2>1. 운영자가 직접 모으는 정보</h2>
-<p>이 게임은 회원 가입 없이 할 수 있습니다. 전화번호, 연락처, 정확한 위치는 모으지 않습니다. 이메일과 이름은 이용자가 구글 계정을 연동할 때만 아래와 같이 처리합니다.</p>
+<p>이 게임은 회원 가입 없이 할 수 있습니다. 전화번호, 연락처, 정확한 위치는 모으지 않습니다. 이메일과 이름은 이용자가 구글 계정이나 Play 게임즈를 연동할 때만 아래와 같이 처리합니다.</p>
 <p>온라인 랭킹을 위해 다음 정보를 구글의 Firebase 서버에 저장합니다.</p>
 <ul>
 <li>이용자가 정한 닉네임과 고른 프로필 이미지</li>
@@ -22,12 +22,12 @@
 <li>랭킹용으로 자동으로 만든 익명 ID, 접속할 때의 IP 주소</li>
 </ul>
 <p>닉네임, 프로필 이미지, 기록, 장비와 코스튬은 게임의 다른 이용자에게 보입니다. 닉네임에 본명이나 연락처를 쓰지 마세요. 게임의 "랭킹 &gt; 내 정보 &gt; 랭킹에서 내 기록 지우기"를 누르면 서버의 랭킹 기록과 익명 ID가 삭제되고, 이후에는 보내지 않습니다. 지우지 않으면 랭킹을 운영하는 동안 보관합니다.</p>
-<p>구글 계정 연동은 선택입니다. 연동하면 게임을 지우거나 기기를 바꿔도 이어서 할 수 있게 다음 정보를 구글의 Firebase 서버에 저장합니다.</p>
+<p>구글 계정과 Play 게임즈 연동은 선택입니다. 연동하면 게임을 지우거나 기기를 바꿔도 이어서 할 수 있게 다음 정보를 구글의 Firebase 서버에 저장합니다.</p>
 <ul>
-<li>구글이 로그인할 때 알려 주는 이메일 주소, 이름, 프로필 사진 주소와 계정 식별 번호</li>
+<li>구글이 로그인할 때 알려 주는 이메일 주소, 이름, 프로필 사진 주소와 계정 식별 번호 (Play 게임즈를 연동하면 게임 이름, 프로필 이미지 주소와 플레이어 식별 번호)</li>
 <li>게임 저장 기록 전체: 단계, 별, 능력치, 다이아, 장비, 코스튬, 펫, 닉네임, 산 상품의 구매 확인 값</li>
 </ul>
-<p>이 정보는 다른 이용자에게 보이지 않으며, 로그인과 이어하기에만 씁니다. 구글 비밀번호는 받지 않습니다. 게임의 "설정 &gt; 구글 계정 &gt; 서버 기록 지우기"를 누르면 저장 기록, 랭킹 기록, 계정 정보가 서버에서 삭제됩니다. "연동 해제"만 누르면 다시 이어할 수 있게 서버에 남습니다. 지우지 않으면 게임을 운영하는 동안 보관합니다.</p>
+<p>이 정보는 다른 이용자에게 보이지 않으며, 로그인과 이어하기에만 씁니다. 구글 비밀번호는 받지 않습니다. 게임의 "설정 &gt; 계정 관리 &gt; 서버 기록 지우기"를 누르면 저장 기록, 랭킹 기록, 계정 정보가 서버에서 삭제됩니다. "연동 해제"만 누르면 다시 이어할 수 있게 서버에 남습니다. 지우지 않으면 게임을 운영하는 동안 보관합니다.</p>
 <p>게임 진행 기록, 다이아와 장비, 설정은 이용자의 기기에 저장됩니다. 기기의 백업 기능이 켜져 있으면 이용자의 구글 계정에 백업될 수 있으며, 운영자는 그 내용을 볼 수 없습니다.</p>
 <h2>2. 광고 (Google AdMob)</h2>
 <p>보상형 광고를 보여 주기 위해 구글의 광고 SDK를 씁니다. 이 SDK는 광고, 분석, 부정 이용 방지를 위해 다음 정보를 자동으로 모으고 공유합니다.</p>
@@ -55,7 +55,7 @@
 <ul>
 <li>광고 ID는 안드로이드 설정의 광고 메뉴에서 재설정하거나 삭제할 수 있습니다.</li>
 <li>기기에 저장된 기록은 앱의 저장공간을 지우거나 앱을 삭제하면 지워집니다. 백업된 기록은 구글 계정의 백업 설정에서 지울 수 있습니다.</li>
-<li>연동한 계정과 서버의 저장 기록은 게임의 "설정 &gt; 구글 계정 &gt; 서버 기록 지우기"에서 지울 수 있습니다.</li>
+<li>연동한 계정과 서버의 저장 기록은 게임의 "설정 &gt; 계정 관리 &gt; 서버 기록 지우기"에서 지울 수 있습니다.</li>
 <li>랭킹 기록은 게임의 "랭킹 &gt; 내 정보"에서 지울 수 있습니다. 앱을 이미 삭제했다면 닉네임과 닉네임 옆의 번호(#1234)를 위 이메일로 알려 주세요.</li>
 <li>열람, 정정, 삭제, 처리 정지는 위 이메일로 요청할 수 있습니다.</li>
 </ul>
@@ -81,13 +81,13 @@
 <li>An anonymous ID created automatically for the ranking, and your IP address when connecting</li>
 </ul>
 <p>Your nickname, picture, record, gear and costumes are visible to other players. Do not use your real name or contact details as a nickname. "Ranking &gt; My Profile &gt; Remove me from ranking" in the game deletes the ranking record and the anonymous ID from the server and stops further uploads. Otherwise we keep them while the ranking is in operation.</p>
-<p>Linking a Google account is optional. If you link one, we store the following on Google Firebase servers so that you can continue after reinstalling the game or switching devices:</p>
+<p>Linking a Google or Play Games account is optional. If you link one, we store the following on Google Firebase servers so that you can continue after reinstalling the game or switching devices:</p>
 <ul>
 <li>The email address, name, profile picture address and account identifier that Google provides at sign-in</li>
 <li>Your full game save: stages, stars, stats, diamonds, gear, costumes, pets, nickname and the purchase tokens of items you bought</li>
 </ul>
-<p>Other players cannot see this. We use it only for sign-in and to restore your progress. We never receive your Google password. "Settings &gt; Google Account &gt; Delete Online Data" in the game deletes the save, the ranking record and the account information from the server. "Unlink" alone keeps them so that you can link again. Otherwise we keep them while the game is in operation.</p>
-<p>We do not collect your phone number, contacts or precise location. We handle your email and name only if you link a Google account.</p>
+<p>Other players cannot see this. We use it only for sign-in and to restore your progress. We never receive your Google password. "Settings &gt; Manage Account &gt; Delete Online Data" in the game deletes the save, the ranking record and the account information from the server. "Unlink" alone keeps them so that you can link again. Otherwise we keep them while the game is in operation.</p>
+<p>We do not collect your phone number, contacts or precise location. We handle your email and name only if you link a Google or Play Games account.</p>
 <p>Progress, diamonds, gear and settings are stored on your device. If device backup is on, they may be backed up to your own Google account. We cannot see that backup.</p>
 <h2>2. Ads (Google AdMob)</h2>
 <p>We use Google's ads SDK to show rewarded ads. It automatically collects and shares the following for advertising, analytics and fraud prevention:</p>
@@ -106,7 +106,7 @@
 <ul>
 <li>Reset or delete the advertising ID in Android's ad settings.</li>
 <li>Clearing the app's storage or uninstalling it deletes the data on your device. Backups can be deleted in your Google account's backup settings.</li>
-<li>A linked account and its online save can be deleted in the game under "Settings &gt; Google Account &gt; Delete Online Data".</li>
+<li>A linked account and its online save can be deleted in the game under "Settings &gt; Manage Account &gt; Delete Online Data".</li>
 <li>Ranking records can be deleted in the game under "Ranking &gt; My Profile". If you have already uninstalled the app, email us your nickname and the number next to it (#1234).</li>
 <li>Contact us at the email above to request access, correction, deletion or restriction.</li>
 </ul>
